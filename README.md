@@ -10,7 +10,7 @@ from monocular depth (injected via FiLM), and multilingual signage (PaddleOCR +
 a frozen CLIP text encoder), trained with a yaw-based curriculum across six
 cities in India (Mumbai, Delhi, Chennai, Bengaluru) and Japan (Tokyo, Osaka).
 
-📄 **Paper:** ACM SIGSPATIAL '26 — [doi:10.1145/3841645.3843286](https://doi.org/10.1145/3841645.3843286)
+📄 **Paper:** ACM SIGSPATIAL '26 — [doi:10.1145/3841645.3843286](https://doi.org/10.1145/3841645.3843286) will be activated soon by ACM Sigsptial
 
 <p align="center">
   <img src="assets/architecture.png" width="98%"><br>
